@@ -1,13 +1,12 @@
 <div align="center">
-  <img src="./banner.svg" alt="Aisyah Bunga Ramadhana Banner" width="100%" />
+  <a>
+    <img src="./banner.svg" alt="Aisyah Bunga Ramadhana Banner" width="100%" />
+  </a>
 </div>
 
 <br/>
 
 <div align="center">
-  <a href="https://aisyahbunga-codes.github.io">
-    <img src="https://img.shields.io/badge/🌸_Open_Interactive_Portfolio-DB2777?style=for-the-badge" alt="Interactive Portfolio" />
-  </a>
   <a href="mailto:aisyahbungaramadhana@gmail.com">
     <img src="https://img.shields.io/badge/Email-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
@@ -57,29 +56,29 @@ I bridge the gap between aesthetics and functionality—crafting clean, responsi
 <details open>
 <summary><b>💻 Web Development &amp; Frontend</b></summary>
 <br/>
-<img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+<a><img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" /></a>
+<a><img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" /></a>
+<a><img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" /></a>
+<a><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" /></a>
+<a><img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" /></a>
 </details>
 
 <details open>
 <summary><b>📊 Database, Analytics &amp; AI</b></summary>
 <br/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+<a><img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" /></a>
+<a><img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" /></a>
+<a><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /></a>
+<a><img src="https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Looker Studio" /></a>
 </details>
 
 <details open>
 <summary><b>🎀 UI/UX Design &amp; Tooling</b></summary>
 <br/>
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
+<a><img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" /></a>
+<a><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /></a>
+<a><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a><img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" /></a>
 </details>
 
 ---
@@ -87,6 +86,10 @@ I bridge the gap between aesthetics and functionality—crafting clean, responsi
 ### 📊 GitHub Overview
 
 <div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=aisyahbunga-codes&show_icons=true&theme=rose&bg_color=FFF1F2&title_color=DB2777&icon_color=EC4899&text_color=4D072B&border_color=FBCFE8&hide_border=false" alt="Aisyah's GitHub Stats" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aisyahbunga-codes&layout=compact&theme=rose&bg_color=FFF1F2&title_color=DB2777&icon_color=EC4899&text_color=4D072B&border_color=FBCFE8&hide_border=false" alt="Most Used Languages" />
+  <a>
+    <img height="175em" src="https://github-readme-stats.vercel.app/api?username=aisyahbunga-codes&show_icons=true&theme=rose&bg_color=FFF1F2&title_color=DB2777&icon_color=EC4899&text_color=4D072B&border_color=FBCFE8&hide_border=false" alt="Aisyah's GitHub Stats" />
+  </a>
+  <a>
+    <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aisyahbunga-codes&layout=compact&theme=rose&bg_color=FFF1F2&title_color=DB2777&icon_color=EC4899&text_color=4D072B&border_color=FBCFE8&hide_border=false" alt="Most Used Languages" />
+  </a>
 </div>
