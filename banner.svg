@@ -1,28 +1,54 @@
 <svg width="1000" height="320" viewBox="0 0 1000 320" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <clipPath id="bannerClip">
-      <rect width="1000" height="320" rx="20"/>
+      <rect width="1000" height="320" rx="20" />
     </clipPath>
 
     <linearGradient id="pinkBg" x1="0" y1="0" x2="1000" y2="320" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFF1F2"/>
-      <stop offset="45%" stop-color="#FFE4E6"/>
-      <stop offset="100%" stop-color="#FCE7F3"/>
+      <stop offset="0%" stop-color="#FFF1F2" />
+      <stop offset="45%" stop-color="#FFE4E6" />
+      <stop offset="100%" stop-color="#FCE7F3" />
     </linearGradient>
 
-    <!-- Reusable Vector Sakura Flower -->
     <g id="sakura">
-      <circle cx="0" cy="-6" r="5" fill="#F472B6"/>
-      <circle cx="5.7" cy="-1.8" r="5" fill="#F472B6"/>
-      <circle cx="3.5" cy="4.8" r="5" fill="#F472B6"/>
-      <circle cx="-3.5" cy="4.8" r="5" fill="#F472B6"/>
-      <circle cx="-5.7" cy="-1.8" r="5" fill="#F472B6"/>
-      <circle cx="0" cy="0" r="3" fill="#FFF1F2"/>
-      <circle cx="0" cy="0" r="1.5" fill="#DB2777"/>
+      <circle cx="0" cy="-6" r="5" fill="#F472B6" />
+      <circle cx="5.7" cy="-1.8" r="5" fill="#F472B6" />
+      <circle cx="3.5" cy="4.8" r="5" fill="#F472B6" />
+      <circle cx="-3.5" cy="4.8" r="5" fill="#F472B6" />
+      <circle cx="-5.7" cy="-1.8" r="5" fill="#F472B6" />
+      <circle cx="0" cy="0" r="3" fill="#FFF1F2" />
+      <circle cx="0" cy="0" r="1.5" fill="#DB2777" />
     </g>
 
-    <!-- Reusable Vector Petal -->
-    <path id="petal" d="M0,-8 C5,-8 8,-2 4,5 C2,8 -2,8 -4,5 C-8,-2 -5,-8 0,-8 Z" fill="#EC4899" opacity="0.75"/>
+    <path id="petal" d="M0,-8 C5,-8 8,-2 4,5 C2,8 -2,8 -4,5 C-8,-2 -5,-8 0,-8 Z" fill="#EC4899" opacity="0.75" />
+
+    <clipPath id="type-clip-1">
+      <rect y="0" height="32" x="260" width="0">
+        <animate attributeName="x" values="260; 15; 15; 260; 260" keyTimes="0; 0.08; 0.18; 0.24; 1" dur="16s" repeatCount="indefinite" />
+        <animate attributeName="width" values="0; 490; 490; 0; 0" keyTimes="0; 0.08; 0.18; 0.24; 1" dur="16s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+
+    <clipPath id="type-clip-2">
+      <rect y="0" height="32" x="260" width="0">
+        <animate attributeName="x" values="260; 260; 25; 25; 260; 260" keyTimes="0; 0.25; 0.33; 0.43; 0.49; 1" dur="16s" repeatCount="indefinite" />
+        <animate attributeName="width" values="0; 0; 470; 470; 0; 0" keyTimes="0; 0.25; 0.33; 0.43; 0.49; 1" dur="16s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+
+    <clipPath id="type-clip-3">
+      <rect y="0" height="32" x="260" width="0">
+        <animate attributeName="x" values="260; 260; 45; 45; 260; 260" keyTimes="0; 0.50; 0.58; 0.68; 0.74; 1" dur="16s" repeatCount="indefinite" />
+        <animate attributeName="width" values="0; 0; 430; 430; 0; 0" keyTimes="0; 0.50; 0.58; 0.68; 0.74; 1" dur="16s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+
+    <clipPath id="type-clip-4">
+      <rect y="0" height="32" x="260" width="0">
+        <animate attributeName="x" values="260; 260; 35; 35; 260" keyTimes="0; 0.75; 0.83; 0.93; 1" dur="16s" repeatCount="indefinite" />
+        <animate attributeName="width" values="0; 0; 450; 450; 0" keyTimes="0; 0.75; 0.83; 0.93; 1" dur="16s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
 
     <style>
       .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-weight: 800; font-size: 38px; fill: #4D072B; }
@@ -54,33 +80,7 @@
         0% { transform: translateX(0); }
         100% { transform: translateX(-400px); }
       }
-      @keyframes cursor-blink {
-        0%, 100% { opacity: 1; }
-        50% { opacity: 0; }
-      }
 
-      /* Rotating Text Animations (9s total loop) */
-      @keyframes cycle-1 {
-        0%, 28% { opacity: 1; transform: translateY(0px); }
-        33%, 95% { opacity: 0; transform: translateY(-6px); }
-        100% { opacity: 1; transform: translateY(0px); }
-      }
-      @keyframes cycle-2 {
-        0%, 30% { opacity: 0; transform: translateY(6px); }
-        35%, 62% { opacity: 1; transform: translateY(0px); }
-        67%, 100% { opacity: 0; transform: translateY(-6px); }
-      }
-      @keyframes cycle-3 {
-        0%, 63% { opacity: 0; transform: translateY(6px); }
-        68%, 95% { opacity: 1; transform: translateY(0px); }
-        100% { opacity: 0; transform: translateY(-6px); }
-      }
-
-      .t1 { animation: cycle-1 9s ease-in-out infinite; }
-      .t2 { animation: cycle-2 9s ease-in-out infinite; }
-      .t3 { animation: cycle-3 9s ease-in-out infinite; }
-
-      /* Negative delays so flowers are ALREADY visible immediately */
       .f1 { animation: fall-right 7s linear infinite; animation-delay: -1.5s; }
       .f2 { animation: fall-left 8.5s linear infinite; animation-delay: -4.2s; }
       .f3 { animation: fall-right 6.5s linear infinite; animation-delay: -3.0s; }
@@ -98,63 +98,63 @@
       .sparkle-4 { animation: sparkle 2.4s infinite ease-in-out; transform-origin: 820px 245px; }
 
       .pulse-circle { animation: pulse-ring 2.5s infinite cubic-bezier(0.215, 0.610, 0.355, 1); }
-      .cursor { animation: cursor-blink 1s step-end infinite; }
       .animated-wave { animation: wave-move 20s linear infinite; }
     </style>
   </defs>
 
   <g clip-path="url(#bannerClip)">
-    <!-- Background -->
-    <rect width="1000" height="320" rx="20" fill="url(#pinkBg)" stroke="#FBCFE8" stroke-width="1.5"/>
+    <rect width="1000" height="320" rx="20" fill="url(#pinkBg)" stroke="#FBCFE8" stroke-width="1.5" />
 
-    <!-- Animated Wave -->
     <g opacity="0.16">
-      <path class="animated-wave" d="M0,280 C150,260 250,300 400,280 C550,260 650,300 800,280 C950,260 1050,300 1200,280 C1350,260 1450,300 1600,280 L1600,320 L0,320 Z" fill="#EC4899"/>
-      <path class="animated-wave" d="M-50,290 C100,275 200,310 350,290 C500,270 600,310 750,290 C900,270 1000,310 1150,290 C1300,270 1400,310 1550,290 L1550,320 L-50,320 Z" fill="#DB2777" opacity="0.6"/>
+      <path class="animated-wave" d="M0,280 C150,260 250,300 400,280 C550,260 650,300 800,280 C950,260 1050,300 1200,280 C1350,260 1450,300 1600,280 L1600,320 L0,320 Z" fill="#EC4899" />
+      <path class="animated-wave" d="M-50,290 C100,275 200,310 350,290 C500,270 600,310 750,290 C900,270 1000,310 1150,290 C1300,270 1400,310 1550,290 L1550,320 L-50,320 Z" fill="#DB2777" opacity="0.6" />
     </g>
 
-    <!-- Falling Sakura Flowers & Petals -->
-    <g transform="translate(80, 0)"><g class="f1"><use href="#sakura" transform="scale(1.1)"/></g></g>
-    <g transform="translate(175, 0)"><g class="f2"><use href="#petal" transform="scale(1.2)"/></g></g>
-    <g transform="translate(260, 0)"><g class="f3"><use href="#sakura" transform="scale(0.9)"/></g></g>
-    <g transform="translate(350, 0)"><g class="f4"><use href="#petal"/></g></g>
-    <g transform="translate(650, 0)"><g class="f5"><use href="#petal" transform="scale(1.1)"/></g></g>
-    <g transform="translate(745, 0)"><g class="f6"><use href="#sakura" transform="scale(1.05)"/></g></g>
-    <g transform="translate(835, 0)"><g class="f7"><use href="#petal" transform="scale(1.25)"/></g></g>
-    <g transform="translate(920, 0)"><g class="f8"><use href="#sakura" transform="scale(0.95)"/></g></g>
-    <g transform="translate(120, 0)"><g class="f9"><use href="#petal" transform="scale(0.9)"/></g></g>
-    <g transform="translate(880, 0)"><g class="f10"><use href="#petal" transform="scale(1.1)"/></g></g>
+    <g transform="translate(80, 0)"><g class="f1"><use href="#sakura" transform="scale(1.1)" /></g></g>
+    <g transform="translate(175, 0)"><g class="f2"><use href="#petal" transform="scale(1.2)" /></g></g>
+    <g transform="translate(260, 0)"><g class="f3"><use href="#sakura" transform="scale(0.9)" /></g></g>
+    <g transform="translate(350, 0)"><g class="f4"><use href="#petal" /></g></g>
+    <g transform="translate(650, 0)"><g class="f5"><use href="#petal" transform="scale(1.1)" /></g></g>
+    <g transform="translate(745, 0)"><g class="f6"><use href="#sakura" transform="scale(1.05)" /></g></g>
+    <g transform="translate(835, 0)"><g class="f7"><use href="#petal" transform="scale(1.25)" /></g></g>
+    <g transform="translate(920, 0)"><g class="f8"><use href="#sakura" transform="scale(0.95)" /></g></g>
+    <g transform="translate(120, 0)"><g class="f9"><use href="#petal" transform="scale(0.9)" /></g></g>
+    <g transform="translate(880, 0)"><g class="f10"><use href="#petal" transform="scale(1.1)" /></g></g>
 
-    <!-- Sparkles -->
-    <path class="sparkle-1" d="M140,65 L143,72 L150,75 L143,78 L140,85 L137,78 L130,75 L137,72 Z" fill="#F472B6"/>
-    <path class="sparkle-2" d="M860,70 L863,77 L870,80 L863,83 L860,90 L857,83 L850,80 L857,77 Z" fill="#DB2777"/>
-    <path class="sparkle-3" d="M180,237 L182,242 L187,245 L182,248 L180,253 L178,248 L173,245 L178,242 Z" fill="#EC4899"/>
-    <path class="sparkle-4" d="M820,237 L822,242 L827,245 L822,248 L820,253 L818,248 L813,245 L818,242 Z" fill="#F472B6"/>
+    <path class="sparkle-1" d="M140,65 L143,72 L150,75 L143,78 L140,85 L137,78 L130,75 L137,72 Z" fill="#F472B6" />
+    <path class="sparkle-2" d="M860,70 L863,77 L870,80 L863,83 L860,90 L857,83 L850,80 L857,77 Z" fill="#DB2777" />
+    <path class="sparkle-3" d="M180,237 L182,242 L187,245 L182,248 L180,253 L178,248 L173,245 L178,242 Z" fill="#EC4899" />
+    <path class="sparkle-4" d="M820,237 L822,242 L827,245 L822,248 L820,253 L818,248 L813,245 L818,242 Z" fill="#F472B6" />
 
-    <!-- Top Pulse Orb -->
-    <circle cx="500" cy="48" r="11" fill="#FCE7F3"/>
-    <circle class="pulse-circle" cx="500" cy="48" r="11" stroke="#EC4899" stroke-width="1.5" fill="none"/>
-    <circle cx="500" cy="48" r="4.5" fill="#DB2777"/>
+    <circle cx="500" cy="48" r="11" fill="#FCE7F3" />
+    <circle class="pulse-circle" cx="500" cy="48" r="11" stroke="#EC4899" stroke-width="1.5" fill="none" />
+    <circle cx="500" cy="48" r="4.5" fill="#DB2777" />
 
-    <!-- Status Pill -->
     <g transform="translate(415, 74)">
-      <rect width="170" height="26" rx="13" fill="#FFFFFF" stroke="#F472B6" stroke-width="1"/>
-      <circle cx="18" cy="13" r="4" fill="#10B981"/>
+      <rect width="170" height="26" rx="13" fill="#FFFFFF" stroke="#F472B6" stroke-width="1" />
+      <circle cx="18" cy="13" r="4" fill="#10B981" />
       <text x="30" y="17" font-family="-apple-system, sans-serif" font-size="11" font-weight="600" fill="#9D174D">Open to Collaborate ✨</text>
     </g>
 
-    <!-- Main Info -->
     <text x="500" y="140" text-anchor="middle" class="title">Aisyah Bunga Ramadhana</text>
-    <text x="500" y="172" text-anchor="middle" class="subtitle">UI/UX &amp; Frontend Developer • Data Analytics Enthusiast</text>
-    <text x="500" y="195" text-anchor="middle" class="tagline">Crafting delightful interfaces &amp; discovering data insights • Information Systems @ UMRI</text>
+    <text x="500" y="172" text-anchor="middle" class="subtitle">Full-Stack Web Developer • UI/UX &amp; Data Analytics Enthusiast</text>
+    <text x="500" y="195" text-anchor="middle" class="tagline">Building responsive web applications &amp; data-driven user experiences</text>
 
-    <!-- Animated Rotating Code Bar -->
-    <g transform="translate(280, 218)">
-      <rect width="440" height="32" rx="16" fill="#FFFFFF" stroke="#FBCFE8" stroke-width="1.2"/>
-      <text x="210" y="20" text-anchor="middle" class="code-text t1">&gt;_ building with Laravel &amp; Tailwind CSS</text>
-      <text x="210" y="20" text-anchor="middle" class="code-text t2">&gt;_ crafting clean UI/UX prototypes in Figma</text>
-      <text x="210" y="20" text-anchor="middle" class="code-text t3">&gt;_ exploring Data Analytics &amp; Python ML</text>
-      <rect x="408" y="9" width="7" height="14" rx="1.5" fill="#DB2777" class="cursor"/>
+    <g transform="translate(240, 218)">
+      <rect width="520" height="32" rx="16" fill="#FFFFFF" stroke="#FBCFE8" stroke-width="1.2" />
+
+      <g clip-path="url(#type-clip-1)">
+        <text x="260" y="20" text-anchor="middle" class="code-text">building web apps with Laravel, Livewire &amp; Tailwind CSS</text>
+      </g>
+      <g clip-path="url(#type-clip-2)">
+        <text x="260" y="20" text-anchor="middle" class="code-text">designing clean, responsive UI/UX &amp; Blade interfaces</text>
+      </g>
+      <g clip-path="url(#type-clip-3)">
+        <text x="260" y="20" text-anchor="middle" class="code-text">managing databases with MySQL &amp; PostgreSQL</text>
+      </g>
+      <g clip-path="url(#type-clip-4)">
+        <text x="260" y="20" text-anchor="middle" class="code-text">exploring Data Analytics &amp; Google Looker Studio</text>
+      </g>
     </g>
   </g>
 </svg>
