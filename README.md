@@ -1,45 +1,92 @@
-### Hi there, I'm Aisyah Bunga Ramadhana 👋
+<div align="center">
+  <img src="./banner.svg" alt="Aisyah Bunga Ramadhana Banner" width="100%" />
+</div>
 
-I am an **Information Systems undergraduate student** at Universitas Muhammadiyah Riau (UMRI) with a strong focus on **Full-Stack Web Development** and **System Analysis**. I enjoy crafting clean, responsive user interfaces and building practical web applications that solve real-world administrative and data challenges.
+<br/>
 
-- 🔭 Currently developing citizen-facing digital public service portals and exploring predictive analytics for socioeconomic data.
-- 🌱 Continuously sharpening my skills in **Laravel**, **Tailwind CSS**, **UI/UX Prototyping**, and **Database Design**.
-- 💬 Ask me about **Web Development (PHP/Laravel), MySQL/PostgreSQL, or System Modeling**.
-- 📍 Based in **Pekanbaru, Indonesia**.
+<div align="center">
+  <a href="https://aisyahbunga-codes.github.io">
+    <img src="https://img.shields.io/badge/🌸_Open_Interactive_Portfolio-DB2777?style=for-the-badge" alt="Interactive Portfolio" />
+  </a>
+  <a href="mailto:aisyahbungaramadhana@gmail.com">
+    <img src="https://img.shields.io/badge/Email-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/aisyahbungar25/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/aisyahbungar/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+</div>
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### 🌸 About Me
 
-**Web Development & Backend**
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+Hi there, I'm **Aisyah Bunga Ramadhana** (`@aisyahbunga-codes`)! I am an **Information Systems** student at **Universitas Muhammadiyah Riau (UMRI)**, Pekanbaru, Indonesia.
 
-**Database & Programming**
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+I bridge the gap between aesthetics and functionality—crafting clean, responsive user interfaces while leveraging data insights to build smarter web applications.
 
-**Version Control & Design**
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h4>✨ What I Do</h4>
+      <ul>
+        <li>👩‍💻 <b>Frontend Development</b>: Building seamless web apps with Laravel, Blade, and Tailwind CSS.</li>
+        <li>🎨 <b>UI/UX Prototyping</b>: Designing intuitive interfaces &amp; wireframes in Figma.</li>
+        <li>📈 <b>Data Analytics</b>: Turning raw data into insights using Python, SQL, and Looker Studio.</li>
+        <li>📚 <b>Academic Focus</b>: Published 3 research papers on digital platforms &amp; e-learning.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🎀 Quick Facts</h4>
+      <ul>
+        <li>🔭 <b>Currently Building</b>: Citizen-facing public service portals &amp; interactive dashboards.</li>
+        <li>🌱 <b>Learning</b>: Predictive analytics (Machine Learning) &amp; Vue.js.</li>
+        <li>💬 <b>Ask Me About</b>: UI/UX, Laravel Blade, SQL queries, and system modeling.</li>
+        <li>☕ <b>Fuel</b>: Iced matcha, clean code, and aesthetic color palettes!</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🛠️ My Tech Palette
+
+<details open>
+<summary><b>💻 Web Development &amp; Frontend</b></summary>
+<br/>
+<img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+</details>
+
+<details open>
+<summary><b>📊 Database, Analytics &amp; AI</b></summary>
+<br/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+</details>
+
+<details open>
+<summary><b>🎀 UI/UX Design &amp; Tooling</b></summary>
+<br/>
+<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
+</details>
 
 ---
 
 ### 📊 GitHub Overview
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=aisyahbunga-codes&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Aisyah's GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aisyahbunga-codes&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" height="165" />
-</p>
-
----
-
-### 🤝 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aisyahbungar25/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/aisyahbungar/)
+<div align="center">
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=aisyahbunga-codes&show_icons=true&theme=rose&bg_color=FFF1F2&title_color=DB2777&icon_color=EC4899&text_color=4D072B&border_color=FBCFE8&hide_border=false" alt="Aisyah's GitHub Stats" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aisyahbunga-codes&layout=compact&theme=rose&bg_color=FFF1F2&title_color=DB2777&icon_color=EC4899&text_color=4D072B&border_color=FBCFE8&hide_border=false" alt="Most Used Languages" />
+</div>
