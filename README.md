@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="#">
+  <a href="#-about-me">
     <img src="./banner.svg" alt="Aisyah Bunga Ramadhana Banner" width="100%" />
   </a>
 </div>
