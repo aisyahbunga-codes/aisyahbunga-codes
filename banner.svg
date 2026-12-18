@@ -1,40 +1,53 @@
 <svg width="1000" height="320" viewBox="0 0 1000 320" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <!-- Pink Rose & Berry Professional Gradient -->
+    <clipPath id="bannerClip">
+      <rect width="1000" height="320" rx="20"/>
+    </clipPath>
+
     <linearGradient id="pinkBg" x1="0" y1="0" x2="1000" y2="320" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FFF1F2"/>
-      <stop offset="35%" stop-color="#FFE4E6"/>
-      <stop offset="70%" stop-color="#FCE7F3"/>
+      <stop offset="45%" stop-color="#FFE4E6"/>
       <stop offset="100%" stop-color="#FCE7F3"/>
     </linearGradient>
 
-    <linearGradient id="accentGrad" x1="0" y1="0" x2="250" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#DB2777"/>
-      <stop offset="100%" stop-color="#EC4899"/>
-    </linearGradient>
+    <!-- Reusable Vector Sakura Flower -->
+    <g id="sakura">
+      <circle cx="0" cy="-6" r="5" fill="#F472B6"/>
+      <circle cx="5.7" cy="-1.8" r="5" fill="#F472B6"/>
+      <circle cx="3.5" cy="4.8" r="5" fill="#F472B6"/>
+      <circle cx="-3.5" cy="4.8" r="5" fill="#F472B6"/>
+      <circle cx="-5.7" cy="-1.8" r="5" fill="#F472B6"/>
+      <circle cx="0" cy="0" r="3" fill="#FFF1F2"/>
+      <circle cx="0" cy="0" r="1.5" fill="#DB2777"/>
+    </g>
+
+    <!-- Reusable Vector Petal -->
+    <path id="petal" d="M0,-8 C5,-8 8,-2 4,5 C2,8 -2,8 -4,5 C-8,-2 -5,-8 0,-8 Z" fill="#EC4899" opacity="0.75"/>
 
     <style>
       .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-weight: 800; font-size: 38px; fill: #4D072B; }
       .subtitle { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-weight: 600; font-size: 16px; fill: #BE185D; }
       .tagline { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; fill: #701A75; font-weight: 500; }
-      .code-text { font-family: "SFMono-Regular", Consolas, Menlo, monospace; font-size: 12px; font-weight: 600; fill: #9D174D; }
-      .badge-text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 11px; font-weight: 700; fill: #FFFFFF; }
+      .code-text { font-family: "SFMono-Regular", Consolas, Menlo, monospace; font-size: 12.5px; font-weight: 600; fill: #9D174D; }
 
-      /* Keyframe Animations */
-      @keyframes float-slow {
-        0%, 100% { transform: translateY(0px) rotate(0deg); }
-        50% { transform: translateY(-10px) rotate(3deg); }
+      @keyframes fall-right {
+        0% { transform: translate(0px, -30px) rotate(0deg); opacity: 0; }
+        10% { opacity: 0.95; }
+        90% { opacity: 0.9; }
+        100% { transform: translate(55px, 350px) rotate(240deg); opacity: 0; }
       }
-      @keyframes float-fast {
-        0%, 100% { transform: translateY(0px) rotate(0deg); }
-        50% { transform: translateY(-14px) rotate(-4deg); }
+      @keyframes fall-left {
+        0% { transform: translate(0px, -30px) rotate(0deg); opacity: 0; }
+        10% { opacity: 0.95; }
+        90% { opacity: 0.9; }
+        100% { transform: translate(-55px, 350px) rotate(-240deg); opacity: 0; }
       }
       @keyframes pulse-ring {
-        0% { r: 12px; opacity: 0.8; }
-        100% { r: 24px; opacity: 0; }
+        0% { r: 10px; opacity: 0.8; }
+        100% { r: 22px; opacity: 0; }
       }
       @keyframes sparkle {
-        0%, 100% { opacity: 0.2; transform: scale(0.8); }
+        0%, 100% { opacity: 0.3; transform: scale(0.8); }
         50% { opacity: 1; transform: scale(1.2); }
       }
       @keyframes wave-move {
@@ -46,78 +59,102 @@
         50% { opacity: 0; }
       }
 
-      /* Applying Animations */
-      .floating-icon-1 { animation: float-slow 4s ease-in-out infinite; transform-origin: center; }
-      .floating-icon-2 { animation: float-fast 4.5s ease-in-out infinite; transform-origin: center; }
-      .floating-icon-3 { animation: float-slow 5s ease-in-out infinite; transform-origin: center; }
-      .floating-icon-4 { animation: float-fast 3.8s ease-in-out infinite; transform-origin: center; }
-      
-      .sparkle-1 { animation: sparkle 2s infinite ease-in-out; transform-origin: 120px 60px; }
-      .sparkle-2 { animation: sparkle 2.5s infinite ease-in-out; transform-origin: 880px 70px; }
-      .sparkle-3 { animation: sparkle 3s infinite ease-in-out; transform-origin: 150px 240px; }
-      .sparkle-4 { animation: sparkle 2.2s infinite ease-in-out; transform-origin: 850px 250px; }
-      
-      .pulse-circle { animation: pulse-ring 2.5s infinite cubic-bezier(0.215, 0.610, 0.355, 1); transform-origin: 500px 52px; }
+      /* Rotating Text Animations (9s total loop) */
+      @keyframes cycle-1 {
+        0%, 28% { opacity: 1; transform: translateY(0px); }
+        33%, 95% { opacity: 0; transform: translateY(-6px); }
+        100% { opacity: 1; transform: translateY(0px); }
+      }
+      @keyframes cycle-2 {
+        0%, 30% { opacity: 0; transform: translateY(6px); }
+        35%, 62% { opacity: 1; transform: translateY(0px); }
+        67%, 100% { opacity: 0; transform: translateY(-6px); }
+      }
+      @keyframes cycle-3 {
+        0%, 63% { opacity: 0; transform: translateY(6px); }
+        68%, 95% { opacity: 1; transform: translateY(0px); }
+        100% { opacity: 0; transform: translateY(-6px); }
+      }
+
+      .t1 { animation: cycle-1 9s ease-in-out infinite; }
+      .t2 { animation: cycle-2 9s ease-in-out infinite; }
+      .t3 { animation: cycle-3 9s ease-in-out infinite; }
+
+      /* Negative delays so flowers are ALREADY visible immediately */
+      .f1 { animation: fall-right 7s linear infinite; animation-delay: -1.5s; }
+      .f2 { animation: fall-left 8.5s linear infinite; animation-delay: -4.2s; }
+      .f3 { animation: fall-right 6.5s linear infinite; animation-delay: -3.0s; }
+      .f4 { animation: fall-left 9s linear infinite; animation-delay: -6.1s; }
+      .f5 { animation: fall-right 7.5s linear infinite; animation-delay: -2.2s; }
+      .f6 { animation: fall-left 8s linear infinite; animation-delay: -5.4s; }
+      .f7 { animation: fall-right 6.8s linear infinite; animation-delay: -0.9s; }
+      .f8 { animation: fall-left 8.2s linear infinite; animation-delay: -3.7s; }
+      .f9 { animation: fall-right 7.2s linear infinite; animation-delay: -4.8s; }
+      .f10 { animation: fall-left 9.2s linear infinite; animation-delay: -2.6s; }
+
+      .sparkle-1 { animation: sparkle 2.2s infinite ease-in-out; transform-origin: 140px 75px; }
+      .sparkle-2 { animation: sparkle 2.6s infinite ease-in-out; transform-origin: 860px 80px; }
+      .sparkle-3 { animation: sparkle 3s infinite ease-in-out; transform-origin: 180px 245px; }
+      .sparkle-4 { animation: sparkle 2.4s infinite ease-in-out; transform-origin: 820px 245px; }
+
+      .pulse-circle { animation: pulse-ring 2.5s infinite cubic-bezier(0.215, 0.610, 0.355, 1); }
       .cursor { animation: cursor-blink 1s step-end infinite; }
       .animated-wave { animation: wave-move 20s linear infinite; }
     </style>
   </defs>
 
-  <!-- Background Canvas -->
-  <rect width="1000" height="320" rx="20" fill="url(#pinkBg)" stroke="#FBCFE8" stroke-width="1.5"/>
+  <g clip-path="url(#bannerClip)">
+    <!-- Background -->
+    <rect width="1000" height="320" rx="20" fill="url(#pinkBg)" stroke="#FBCFE8" stroke-width="1.5"/>
 
-  <!-- Animated Background Wave / Flow -->
-  <g opacity="0.15">
-    <path class="animated-wave" d="M0,280 C150,260 250,300 400,280 C550,260 650,300 800,280 C950,260 1050,300 1200,280 C1350,260 1450,300 1600,280 L1600,320 L0,320 Z" fill="#EC4899"/>
-    <path class="animated-wave" d="M-50,290 C100,275 200,310 350,290 C500,270 600,310 750,290 C900,270 1000,310 1150,290 C1300,270 1400,310 1550,290 L1550,320 L-50,320 Z" fill="#DB2777" opacity="0.6"/>
-  </g>
+    <!-- Animated Wave -->
+    <g opacity="0.16">
+      <path class="animated-wave" d="M0,280 C150,260 250,300 400,280 C550,260 650,300 800,280 C950,260 1050,300 1200,280 C1350,260 1450,300 1600,280 L1600,320 L0,320 Z" fill="#EC4899"/>
+      <path class="animated-wave" d="M-50,290 C100,275 200,310 350,290 C500,270 600,310 750,290 C900,270 1000,310 1150,290 C1300,270 1400,310 1550,290 L1550,320 L-50,320 Z" fill="#DB2777" opacity="0.6"/>
+    </g>
 
-  <!-- Sparkles / Twinkling Stars -->
-  <path class="sparkle-1" d="M120,48 L123,55 L130,58 L123,61 L120,68 L117,61 L110,58 L117,55 Z" fill="#F472B6"/>
-  <path class="sparkle-2" d="M880,62 L883,69 L890,72 L883,75 L880,82 L877,75 L870,72 L877,69 Z" fill="#DB2777"/>
-  <path class="sparkle-3" d="M150,232 L152,237 L157,239 L152,241 L150,246 L148,241 L143,239 L148,237 Z" fill="#EC4899"/>
-  <path class="sparkle-4" d="M850,242 L852,247 L857,249 L852,251 L850,256 L848,251 L843,249 L848,247 Z" fill="#F472B6"/>
+    <!-- Falling Sakura Flowers & Petals -->
+    <g transform="translate(80, 0)"><g class="f1"><use href="#sakura" transform="scale(1.1)"/></g></g>
+    <g transform="translate(175, 0)"><g class="f2"><use href="#petal" transform="scale(1.2)"/></g></g>
+    <g transform="translate(260, 0)"><g class="f3"><use href="#sakura" transform="scale(0.9)"/></g></g>
+    <g transform="translate(350, 0)"><g class="f4"><use href="#petal"/></g></g>
+    <g transform="translate(650, 0)"><g class="f5"><use href="#petal" transform="scale(1.1)"/></g></g>
+    <g transform="translate(745, 0)"><g class="f6"><use href="#sakura" transform="scale(1.05)"/></g></g>
+    <g transform="translate(835, 0)"><g class="f7"><use href="#petal" transform="scale(1.25)"/></g></g>
+    <g transform="translate(920, 0)"><g class="f8"><use href="#sakura" transform="scale(0.95)"/></g></g>
+    <g transform="translate(120, 0)"><g class="f9"><use href="#petal" transform="scale(0.9)"/></g></g>
+    <g transform="translate(880, 0)"><g class="f10"><use href="#petal" transform="scale(1.1)"/></g></g>
 
-  <!-- Decorative Rings and Orbs -->
-  <circle cx="500" cy="52" r="12" fill="#FCE7F3"/>
-  <circle class="pulse-circle" cx="500" cy="52" r="12" stroke="#EC4899" stroke-width="1.5" fill="none"/>
-  <circle cx="500" cy="52" r="5" fill="#DB2777"/>
+    <!-- Sparkles -->
+    <path class="sparkle-1" d="M140,65 L143,72 L150,75 L143,78 L140,85 L137,78 L130,75 L137,72 Z" fill="#F472B6"/>
+    <path class="sparkle-2" d="M860,70 L863,77 L870,80 L863,83 L860,90 L857,83 L850,80 L857,77 Z" fill="#DB2777"/>
+    <path class="sparkle-3" d="M180,237 L182,242 L187,245 L182,248 L180,253 L178,248 L173,245 L178,242 Z" fill="#EC4899"/>
+    <path class="sparkle-4" d="M820,237 L822,242 L827,245 L822,248 L820,253 L818,248 L813,245 L818,242 Z" fill="#F472B6"/>
 
-  <!-- Pill Badge: Status -->
-  <g transform="translate(415, 78)">
-    <rect width="170" height="26" rx="13" fill="#FCE7F3" stroke="#F472B6" stroke-width="1"/>
-    <circle cx="18" cy="13" r="4" fill="#10B981"/>
-    <text x="30" y="17" font-family="-apple-system, sans-serif" font-size="11" font-weight="600" fill="#9D174D">Open to Collaborate ✨</text>
-  </g>
+    <!-- Top Pulse Orb -->
+    <circle cx="500" cy="48" r="11" fill="#FCE7F3"/>
+    <circle class="pulse-circle" cx="500" cy="48" r="11" stroke="#EC4899" stroke-width="1.5" fill="none"/>
+    <circle cx="500" cy="48" r="4.5" fill="#DB2777"/>
 
-  <!-- Main Information -->
-  <text x="500" y="142" text-anchor="middle" class="title">Aisyah Bunga Ramadhana</text>
-  <text x="500" y="174" text-anchor="middle" class="subtitle">UI/UX &amp; Frontend Developer • Data Analytics Enthusiast</text>
-  <text x="500" y="196" text-anchor="middle" class="tagline">Crafting delightful interfaces &amp; discovering data insights • Information Systems @ UMRI</text>
+    <!-- Status Pill -->
+    <g transform="translate(415, 74)">
+      <rect width="170" height="26" rx="13" fill="#FFFFFF" stroke="#F472B6" stroke-width="1"/>
+      <circle cx="18" cy="13" r="4" fill="#10B981"/>
+      <text x="30" y="17" font-family="-apple-system, sans-serif" font-size="11" font-weight="600" fill="#9D174D">Open to Collaborate ✨</text>
+    </g>
 
-  <!-- Interactive/Code bar -->
-  <g transform="translate(340, 216)">
-    <rect width="320" height="28" rx="14" fill="#FFFFFF" stroke="#FBCFE8" stroke-width="1"/>
-    <text x="20" y="18" class="code-text">&gt;_ building with Laravel, Tailwind &amp; Python</text>
-    <rect x="296" y="7" width="7" height="14" fill="#DB2777" class="cursor"/>
-  </g>
+    <!-- Main Info -->
+    <text x="500" y="140" text-anchor="middle" class="title">Aisyah Bunga Ramadhana</text>
+    <text x="500" y="172" text-anchor="middle" class="subtitle">UI/UX &amp; Frontend Developer • Data Analytics Enthusiast</text>
+    <text x="500" y="195" text-anchor="middle" class="tagline">Crafting delightful interfaces &amp; discovering data insights • Information Systems @ UMRI</text>
 
-  <!-- FLOATING TECH ICONS -->
-  <g class="floating-icon-1" transform="translate(90, 110)">
-    <rect width="52" height="52" rx="14" fill="#FFFFFF" filter="drop-shadow(0px 4px 10px rgba(219, 39, 119, 0.12))" stroke="#FCE7F3" stroke-width="1.5"/>
-    <text x="26" y="32" text-anchor="middle" font-size="22">🎨</text>
-  </g>
-  <g class="floating-icon-2" transform="translate(170, 150)">
-    <rect width="48" height="48" rx="12" fill="#FFFFFF" filter="drop-shadow(0px 4px 10px rgba(219, 39, 119, 0.12))" stroke="#FCE7F3" stroke-width="1.5"/>
-    <text x="24" y="30" text-anchor="middle" font-size="20">💻</text>
-  </g>
-  
-  <g class="floating-icon-3" transform="translate(850, 110)">
-    <rect width="52" height="52" rx="14" fill="#FFFFFF" filter="drop-shadow(0px 4px 10px rgba(219, 39, 119, 0.12))" stroke="#FCE7F3" stroke-width="1.5"/>
-    <text x="26" y="32" text-anchor="middle" font-size="22">📊</text>
-  </g>
-  <g class="floating-icon-4" transform="translate(775, 150)">
-    <rect width="48" height="48" rx="12" fill="#FFFFFF" filter="drop-shadow(0px 4px 10px rgba(219, 39, 119, 0.12))" stroke="#FCE7F3" stroke-width="1.5"/>
-    <text x="24" y="30" text-anchor="middle" font-size="20">🌸</text>
+    <!-- Animated Rotating Code Bar -->
+    <g transform="translate(280, 218)">
+      <rect width="440" height="32" rx="16" fill="#FFFFFF" stroke="#FBCFE8" stroke-width="1.2"/>
+      <text x="210" y="20" text-anchor="middle" class="code-text t1">&gt;_ building with Laravel &amp; Tailwind CSS</text>
+      <text x="210" y="20" text-anchor="middle" class="code-text t2">&gt;_ crafting clean UI/UX prototypes in Figma</text>
+      <text x="210" y="20" text-anchor="middle" class="code-text t3">&gt;_ exploring Data Analytics &amp; Python ML</text>
+      <rect x="408" y="9" width="7" height="14" rx="1.5" fill="#DB2777" class="cursor"/>
+    </g>
   </g>
 </svg>
